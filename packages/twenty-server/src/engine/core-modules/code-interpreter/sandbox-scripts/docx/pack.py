@@ -16,6 +16,8 @@ import zipfile
 from pathlib import Path
 
 
+import utils.transport
+import utils.session
 def main():
     parser = argparse.ArgumentParser(description="Pack a directory into an Office file")
     parser.add_argument("input_directory", help="Unpacked Office document directory")

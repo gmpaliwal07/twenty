@@ -3,8 +3,8 @@
   "version": "0.3.1",
   "description": "[DEPRECATED] Use twenty-sdk instead: https://www.npmjs.com/package/twenty-sdk",
   "scripts": {
-    "build": "echo 'use npx nx build'",
-    "start": "echo 'deprecated'"
+    "build": "node init && echo 'use npx nx build'",
+    "start": "node init && echo 'deprecated'"
   },
   "license": "AGPL-3.0"
 }

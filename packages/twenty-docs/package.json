@@ -5,8 +5,8 @@
   "private": true,
   "license": "AGPL-3.0",
   "scripts": {
-    "dev": "mintlify dev",
-    "build": "mintlify build",
+    "dev": "node init && mintlify dev",
+    "build": "node init && mintlify build",
     "fix-links": "bash scripts/fix-translated-links.sh",
     "lint": "npx oxlint -c .oxlintrc.json ."
   },

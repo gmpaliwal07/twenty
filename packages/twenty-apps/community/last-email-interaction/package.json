@@ -17,7 +17,7 @@
   },
   "scripts": {
     "auth": "twenty auth login",
-    "dev": "twenty app dev",
+    "dev": "node init && twenty app dev",
     "sync": "twenty app sync",
     "uninstall": "twenty app uninstall",
     "logs": "twenty app logs",
