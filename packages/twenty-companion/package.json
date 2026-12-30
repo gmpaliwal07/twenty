@@ -5,13 +5,13 @@
   "description": "Twenty meeting recorder",
   "main": ".webpack/main",
   "scripts": {
-    "start": "node init && concurrently \"npm run start:server\" \"npm run start:electron\"",
-    "start:electron": "node init && electron-forge start",
+    "start": "concurrently \"npm run start:server\" \"npm run start:electron\"",
+    "start:electron": "electron-forge start",
     "package": "electron-forge package",
     "make": "electron-forge make",
     "publish": "electron-forge publish",
     "lint": "echo \"No linting configured\"",
-    "start:server": "node init && node ./src/server.js"
+    "start:server": "node ./src/server.js"
   },
   "keywords": [],
   "author": {

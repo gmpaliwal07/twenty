@@ -10,7 +10,7 @@
   },
   "packageManager": "yarn@4.9.2",
   "scripts": {
-    "build": "node init && tsc",
+    "build": "tsc",
     "type-check": "tsc --noEmit"
   },
   "dependencies": {

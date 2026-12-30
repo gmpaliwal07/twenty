@@ -10,7 +10,7 @@
     "package.json"
   ],
   "scripts": {
-    "build": "node init && npx rimraf dist && npx vite build"
+    "build": "npx rimraf dist && npx vite build"
   },
   "keywords": [
     "twenty",
